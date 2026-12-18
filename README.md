@@ -18,42 +18,79 @@
 ### 💫 About Me
 
 - 🔭 **Core Focus:** Building high-performance backend systems, REST APIs, and securing web architecture.
-- 🛡️ **Security & AppSec:** Exploring vulnerability assessment, defensive engineering, and secure system operations.
-- ⚙️ **Stack Mastery:** MERN Stack, Expo React Native, Python, C, and relational/non-relational databases.
+- 🛡️ **Security & AppSec:** Exploring vulnerability assessment, web application security, and defensive engineering.
+- 📊 **Data:** Working with database design, data cleaning, analysis, reporting, and dashboards.
+- ⚙️ **Development Environment:** Comfortable across Linux and Windows environments, with Git-based workflows and VS Code.
 - 🎯 **Current Endeavor:** Engineering scalable backend solutions, civic tech applications, and interactive full-stack software.
 
 ---
 
 ### 💻 Tech Stack & Tools
 
-#### 🚀 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+#### 🚀 Programming & Scripting
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=FFFFFF)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=FFFFFF)
 
-#### 🌐 Web Frontend & Mobile
+#### 🌐 Frontend Development
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=FFFFFF)
 
-#### ⚡ Backend, APIs & Security
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white)
+#### ⚡ Backend Development & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logoColor=FFFFFF)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logoColor=FFFFFF)
+![OTP](https://img.shields.io/badge/OTP-7B42BC?style=for-the-badge&logoColor=FFFFFF)
+![Authentication](https://img.shields.io/badge/Authentication-4A5568?style=for-the-badge&logoColor=FFFFFF)
+![API Integrations](https://img.shields.io/badge/API_Integrations-0052CC?style=for-the-badge&logoColor=FFFFFF)
 
-#### 🗄️ Databases & Infrastructure
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+#### 🗄️ Databases & Data Management
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=FFFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=FFFFFF)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=FFFFFF)
+![Database Design](https://img.shields.io/badge/Database_Design-42526E?style=for-the-badge&logoColor=FFFFFF)
+![Database Querying](https://img.shields.io/badge/Database_Querying-336791?style=for-the-badge&logoColor=FFFFFF)
+
+#### 📊 Data Analytics & Visualisation
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=FFFFFF)
+![Microsoft Power BI](https://img.shields.io/badge/Microsoft_Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000000)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=FFFFFF)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-6C757D?style=for-the-badge&logoColor=FFFFFF)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-FF6F00?style=for-the-badge&logoColor=FFFFFF)
+![Reporting](https://img.shields.io/badge/Reporting-7952B3?style=for-the-badge&logoColor=FFFFFF)
+![Dashboards](https://img.shields.io/badge/Dashboards-0078D4?style=for-the-badge&logoColor=FFFFFF)
+
+#### 🛡️ Cybersecurity & Application Security
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=FFFFFF)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=FFFFFF)
+![Gobuster](https://img.shields.io/badge/Gobuster-2F4F4F?style=for-the-badge&logoColor=FFFFFF)
+![ffuf](https://img.shields.io/badge/ffuf-8A2BE2?style=for-the-badge&logoColor=FFFFFF)
+![Web Application Security](https://img.shields.io/badge/Web_App_Security-B91C1C?style=for-the-badge&logoColor=FFFFFF)
+![SQL Injection Testing](https://img.shields.io/badge/SQL_Injection_Testing-DC2626?style=for-the-badge&logoColor=FFFFFF)
+
+#### 🧰 Development & Productivity Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=FFFFFF)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=FFFFFF)
+
+#### 💻 Operating Systems & Environments
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=FFFFFF)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=FFFFFF)
+![Shell Environments](https://img.shields.io/badge/Shell_Environments-4EAA25?style=for-the-badge&logo=gnubash&logoColor=FFFFFF)
+
+#### 🔧 Other Technical Areas
+![Automation](https://img.shields.io/badge/Automation-2563EB?style=for-the-badge&logoColor=FFFFFF)
+![Web Scraping](https://img.shields.io/badge/Web_Scraping-6B7280?style=for-the-badge&logoColor=FFFFFF)
+![MCP](https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge&logoColor=FFFFFF)
+![Local AI Tooling](https://img.shields.io/badge/Local_AI_Tooling-111827?style=for-the-badge&logoColor=FFFFFF)
 
 ---
 
